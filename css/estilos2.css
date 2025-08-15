@@ -1,0 +1,179 @@
+body{
+	background: #BEDBFF;
+	font-family: Tempus Sans ITC;
+	color: #E7180B;
+	font-size: 20px;
+	line-height: 28px;margin: 0;
+
+}
+
+.container{
+	width: 85%;
+	max-width: 850px;
+	margin: 0 auto;
+}
+.header {
+	background: #372AAC;
+	color: #155DFC;
+	padding: 19px 0px;
+}
+.header a {
+	color: #F5F5F4;
+	text-decoration: none;
+}
+
+.logo-nav-container{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo {
+	font-size: 35px;
+	letter-spacing: 3px;
+}
+
+.navigation ul{
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.navigation ul{
+	display: inline-block;
+}
+
+.navigation ul li a{
+	display: block;
+	padding: 6px 14px;
+	border-radius: 5px;
+	transition: all 0.6s linear;
+}
+
+.navigation ul li a:hover{
+	background: #030712;
+	color: #2B7FFF;
+}
+img{
+	width: 100%;
+	height: 100%;
+}
+
+.imagenes{
+	width: 85%;
+	max-width: 1400px;
+	margin: auto;
+}
+.imagenes h1{
+	text-align: center;
+	font-size: 40px;
+	margin: 15px 0px 60px;
+	color: #F8FAFC;
+	text-shadow: 0px 0px 10px #3F3F46;
+}
+
+.imagenes-container{
+	display: flex;
+	justify-content: space-between;
+}
+.imagenes-item{
+	width: 30%;
+	position: relative;
+	overflow: hidden;
+}
+
+.imagenes-text{
+	position: absolute;
+	bottom: 0;
+	padding: 15px;
+	background: rgba(0, 0, 0, 1.6);
+	color: #CAD5E2;
+	transform: translateY(100%);
+	transition: all 0.6 ease-out;
+}
+
+.imagenes-item p{
+	text-align: justify;
+}
+
+.imagenes-item:hover .imagenes-text{
+	transform: translateY(0%);
+	transition: all 500ms;
+	cursor: pointer;
+}
+
+.info-container{
+	width: 100%;
+	background: #4F39F6;
+	color: #F8FAFC;
+	margin-top: 35px;
+}
+
+.info-main{
+	max-width: 1000px;
+	width: 95%;
+	margin: auto;
+	text-align: center;
+	padding: 30px 200px;
+}
+.info-main h3{
+	text-shadow: 0px 0px 20px #E2E8F0;
+	font-size: 32px;
+	text-align: center;
+}
+
+.info-main p{
+	padding: 15px 0;
+	font-size: 26px;
+}
+
+.info-main a{
+	display: inline-block;
+	text-shadow: 0px 0px 10px #45556C ;
+	color: #F8FAFC;
+	text-decoration: none;
+	padding: 0px 20px;
+	background-color: #030712;
+	border-radius: 5px;
+}
+.info-main a:hover{
+	background: #ffffff;
+	color: #1447E6;
+}
+
+foter{
+	width: 100%;
+}
+
+.foter-container{
+	width: 100%;
+	background: #F8FAFC;
+	color: #020618;
+}
+.foter-main{
+	max-width: 1000px;
+	width: 96%;
+	margin: auto;
+	display: flex;
+	padding: 41px 0;
+	flex-wrap: wrap;
+}
+
+.foter-main .foter-colum{
+	width: calc(100%/3);
+	text-align: justify;
+}
+
+.foter-main .foter-colum h4{
+	font-size: 25px;
+	text-shadow: 0px 0px 10px ;
+	margin-bottom: 15px;
+}
+
+.foter-main .foter-colum imput[type="email"]{
+	border: none;
+	width: 75%;
+	border: 2px solid #372AAC;
+	font-size: 15px;
+	padding: 10px;
+	font-family: Arial;
+}
